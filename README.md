@@ -1,5 +1,7 @@
 # Ultimate Console
 
+[Português](README.md) | [English](README.en.md) | [Français](README.fr.md)
+
 Pequeno jogo em C++ para Arduino Uno, feito e testado no Wokwi. O projeto tem dois modos: **Game**, em que você move o personagem para pegar estrelas, e **Radar**, que mostra a distância medida pelo sensor ultrassônico.
 
 [Simular no Wokwi](https://wokwi.com/projects/483063651347257345)
