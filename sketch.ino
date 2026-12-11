@@ -67,7 +67,7 @@ bool showingScore = false;
 unsigned long lastMove = 0;
 unsigned long lastRadar = 0;
 unsigned long lastButtonTime = 0;
-unsigned long scoreMessageUntil = 0;
+unsigned long scoreMessageStarted = 0;
 
 void setup() {
   Serial.begin(9600);
@@ -138,7 +138,7 @@ void game() {
   unsigned long now = millis();
 
   if (showingScore) {
-    if (now < scoreMessageUntil) {
+    if (now - scoreMessageStarted < SCORE_MESSAGE_DURATION) {
       return;
     }
     showingScore = false;
@@ -197,7 +197,7 @@ void showScore() {
   lcd.print("Continue o jogo");
 
   showingScore = true;
-  scoreMessageUntil = millis() + SCORE_MESSAGE_DURATION;
+  scoreMessageStarted = millis();
 }
 
 void drawGame() {
