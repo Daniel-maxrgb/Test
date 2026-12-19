@@ -1,4 +1,4 @@
-# Ultimate Console
+# Test Game
 
 [Português](README.md) | [English](README.en.md) | [Français](README.fr.md)
 
